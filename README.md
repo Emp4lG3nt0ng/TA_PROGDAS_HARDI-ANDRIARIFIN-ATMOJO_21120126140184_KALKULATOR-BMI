@@ -8,7 +8,7 @@ cara menjalankan
   2. cari folder XAMMP > htdocs
   3. kemudian tambahkan file baru dan beri nama BMI
   4. lalu buka VS Code dan open file folder BMI yang sudah dibuat
-  5. buat 2 file didalam GUI.css dan Perhitungan BMI.php
+  5. buat 2 file didalam File BMI, GUI.css dan Perhitungan BMI.php
   6. copy dan paste
   7. buka browser, ketik localhost
   8. setelah itu, buka htdocs > BMI > Perhitungan BMI.css
