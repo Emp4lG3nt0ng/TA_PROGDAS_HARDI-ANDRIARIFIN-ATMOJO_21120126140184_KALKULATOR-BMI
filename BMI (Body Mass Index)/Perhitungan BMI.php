@@ -35,7 +35,7 @@ class KalkulatorBMI {
     }
 }
 
-// Class Stack untuk menyimpan data BMI (Modul 7)
+// Encapsulation dan Class Stack untuk menyimpan data BMI (Modul 5 dan Modul 6)
 class Stack {
     private $data = [];
 
