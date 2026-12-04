@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -128,47 +129,6 @@ button:hover {
     margin-bottom: 8px;
 }
 
-footer {
-    text-align: center;
-    margin-top: 25px;
-    color: #94a3b8;
-    font-size: 12px;
-}
-
-.history {
-    margin-top: 25px;
-    padding-top: 20px;
-    border-top: 1px solid #e2e8f0;
-}
-
-.history h3 {
-    margin-bottom: 15px;
-    color: #334155;
-}
-
-.history-item {
-    background: #f8fafc;
-    padding: 12px;
-    border-radius: 8px;
-    margin-bottom: 10px;
-}
-
-.history-item h4 {
-    color: #2563eb;
-    margin-bottom: 8px;
-}
-
-.history-item p {
-    color: #64748b;
-    font-size: 14px;
-    margin-bottom: 5px;
-}
-
-.history-item small {
-    color: #94a3b8;
-}
-
-
 /* Tampilan riwayat BMI */
 .history {
     margin-top: 25px;
@@ -205,19 +165,10 @@ footer {
     margin-top: 8px;
 }
 
-/* Tombol hapus riwayat */
+/* Tombol hapus seluruh riwayat */
 .delete-button {
     background: #dc2626;
     margin-bottom: 15px;
-}
-
-.delete-button:hover {
-    background: #b91c1c;
-}
-
-.delete-button {
-    background: #dc2626;
-    margin-top: 10px;
 }
 
 .delete-button:hover {
